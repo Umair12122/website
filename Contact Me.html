@@ -1,0 +1,282 @@
+<!doctype html>
+<html>
+<head>
+	
+		<div class="theme-controls">
+    <label>Background:
+        <input type="color" id="bgColorPicker">
+    </label>
+
+    <label>Text:
+        <input type="color" id="textColorPicker">
+    </label>
+</div>
+
+
+
+<script>
+    const bgPicker = document.getElementById('bgColorPicker');
+    const textPicker = document.getElementById('textColorPicker');
+
+    // Default colours (matching your CSS)
+    const defaultBg = "#000000";
+    const defaultText = "#FFFFFF";
+
+    // Apply defaults on load
+    document.body.style.backgroundColor = defaultBg;
+
+    // Apply text colour to ALL <p1> elements
+    function updateTextColor(color) {
+        document.querySelectorAll("p1").forEach(el => {
+            el.style.color = color;
+        });
+    }
+
+    updateTextColor(defaultText);
+
+    // Update background colour live
+    bgPicker.addEventListener('input', () => {
+        document.body.style.backgroundColor = bgPicker.value;
+    });
+
+    // Update text colour live
+    textPicker.addEventListener('input', () => {
+        updateTextColor(textPicker.value);
+    });
+
+    // Reset pickers to defaults on refresh
+    window.addEventListener("load", () => {
+        bgPicker.value = defaultBg;
+        textPicker.value = defaultText;
+    });
+</script>
+	
+	
+	
+	<script type="text/javascript" src="textsizer.js">
+</script>
+	
+		
+	<script type="text/javascript">
+alert("Feel free to contact me anytime. I’m always open to new opportunities and collaborations.");
+</script>
+	
+	
+	
+	
+<meta charset="utf-8">
+<title>website </title>
+<link href="Umair website style.css" rel="stylesheet" type="text/css">
+	
+	<style>
+	#RightContainer {
+	 background-color: #000000;
+    float: left;
+  height: 686px;
+	margin: 0px;
+    width: 948px;
+
+	
+}
+	
+	
+	</style>
+</head>
+
+
+<body onLoad="show5()">
+	
+	<span id="liveclock" style="position:absolute;left:70px;top:20px;">
+</span>
+
+<script language="JavaScript">
+/*
+Upper Left Corner Live Clock Script- (c) Dynamic Drive (www.dynamicdrive.com)
+For full source code, 100's more DHTML scripts, and TOS,
+visit http://www.dynamicdrive.com
+*/
+function show5(){
+ if (!document.layers&&!document.all&&!document.getElementById)
+ return
+ var Digital=new Date()
+ var hours=Digital.getHours()
+ var minutes=Digital.getMinutes()
+ var seconds=Digital.getSeconds()
+ var dn="AM" 
+ if (hours>12){
+ dn="PM"
+ hours=hours-12
+ }
+ if (hours==0)
+ hours=12
+ if (minutes<=9)
+ minutes="0"+minutes
+ if (seconds<=9)
+ seconds="0"+seconds
+//change font size here to your desire
+myclock="<font size='5' face='Arial' color='white' ><b><font size='1'>Current Time:</font></br>"+hours+":"+minutes+":"
+ +seconds+" "+dn+"</b></font>"
+if (document.layers){
+document.layers.liveclock.document.write(myclock)
+document.layers.liveclock.document.close()
+}
+else if (document.all)
+liveclock.innerHTML=myclock
+else if (document.getElementById)
+document.getElementById("liveclock").innerHTML=myclock
+setTimeout("show5()",1000)
+ }
+</script>
+
+	
+	
+	
+<div id="firstboxcontainer">
+	
+	
+  <div id="Heading">
+      <h1> YOUR VISION, MY CODE — PERFECT WEBSITE DELIVERED </h1>
+	  
+	  </div>
+	  
+	  
+	  <div id="Navigation">
+		  
+
+
+
+ 
+  
+  
+			  
+
+	
+	  <div id="HomeNavigationbox"><a href="HomePage - Actual Correct One.html" class="menu-button"> HOME</a>	 </div>
+		  
+<div id="NavigationContainer1">
+  <div id="ExperienceBox"><a href="Experience.html" class="menu-button">
+        <span class="icon">💼</span>
+        EXPERIENCE
+    </a></div>
+	<div id="SkillsBox"><a href="Skills.html" class="menu-button"> 
+        <span class="icon">🛠️</span>
+        SKILLS
+    </a> </div>
+	</div>
+	
+
+	
+
+	
+<div id="NavigationContainer2">
+  <div id="AchievementsBox">  <a href="Achievements.html" class="menu-button"> 
+        <span class="icon">🏆</span>
+        ACHIEVEMENTS
+    </a> </div>
+<div id="ContactMeBox"><a href="Contact Me.html" class="menu-button">
+        <span class="icon">📞</span>
+        CONTACT
+    </a>
+</div>
+	</div>
+	
+  </div>
+ 
+	  </div>
+  
+	
+	
+	
+
+	
+
+	 
+	
+	
+<div id="LeftContainer">
+  
+	
+	
+  
+		
+<video width="600" height="400" controls="controls" >
+  <source src="videoplayback.mp4" type="video/mp4">
+</video>
+ 
+	</div>
+	
+<div id="RightContainer"> 
+	<div class="container">
+  <form action="action_page.php">
+
+    <label for="fname">Full Name</label>
+    <input name="Fullname" type="text" required="required" id="fname" placeholder="Your Full name..">
+
+    <label for="lname">Email</label>
+    <input name="Email" type="Email" required="required" id="Ename" placeholder="Your Email ..">
+
+ 
+    <label for="subject">Subject</label>
+    <textarea name="subject" required="required" id="subject" style="height:200px" placeholder="Write something.."></textarea>
+
+    <input type="submit" value="Submit">
+	  
+	   <a href="javascript:ts('body',1)">+ INCREASE TEXT</a> | <a
+href="javascript:ts('body',-1)">+ DECREASE TEXT</a>
+
+  </form>
+</div>
+	</div>
+	
+	
+	
+	
+		
+	
+   
+<div id="BoxForSMApps">
+		
+		<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;EMAIL - umairn830@gmail.com
+        </p>
+		
+		  	  <div id="SocialBox">
+
+    <a href="https://www.instagram.com/" class="social-button">
+        <img src="../WEBSITE PICS/instagram-logo-png-transparent-background.png" width="51" height="46" alt=""/>
+    </a>
+
+    <a href="https://www.linkedin.com/login" class="social-button">
+       <img src="../WEBSITE PICS/linkedin logo new.webp" width="90" height="82" alt=""/>
+    </a>
+
+    <a href="https://x.com/home" class="social-button">
+        <img src="../WEBSITE PICS/X LOGO.png" width="56" height="56" alt=""/>
+    </a>
+
+    <a href="https://www.tiktok.com/login" class="social-button">
+    <img src="../WEBSITE PICS/tiktok-logo-tiktok-logo-transparent-tiktok-icon.webp" width="66" height="67" alt=""/> </a>
+
+</div>
+
+
+		  
+		</div>
+ 
+
+  
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+		
+</body>
+</html>
